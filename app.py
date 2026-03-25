@@ -9,5 +9,9 @@ def login(username, password):
         return True
     return False
 
+def add_task(task, task_list):
+    task_list.append(task)
+    return task_list
+
 if __name__ == "__main__":
     welcome()
